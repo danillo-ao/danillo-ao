@@ -32,7 +32,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/danillo-ao/puppet-mk-releases"><img src="src/banners/puppet-mk.webp" width="100%" alt="Puppet MK: um só teclado e mouse para todos os computadores da mesa, pela rede local"></a>
+  <a href="https://github.com/danillo-ao/puppet-mk"><img src="src/banners/puppet-mk.webp" width="100%" alt="Puppet MK: um só teclado e mouse para todos os computadores da mesa, pela rede local"></a>
 </p>
 
 ### Outros projetos
